@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-variant":"#343439","surface-bright":"#38393d","secondary-fixed-dim":"#59dea0","surface-container-highest":"#343439","on-secondary-fixed-variant":"#005234","tertiary-fixed-dim":"#ffb3ae","surface-container-high":"#292a2e","secondary-fixed":"#78fbbb","on-error-container":"#ffdad6","on-secondary-container":"#00341f","tertiary":"#ffb3ae","tertiary-container":"#ff6764","surface-tint":"#ffb693","error-container":"#93000a","on-tertiary":"#68000c","primary-container":"#ff6b00","on-secondary":"#003823","primary-fixed":"#ffdbcc","on-error":"#690005","on-primary":"#561f00","error":"#ffb4ab","secondary-container":"#01a870","background":"#121317","surface-container":"#1e1f24","on-primary-fixed":"#351000","on-tertiary-container":"#6a000c","surface-container-lowest":"#0d0e12","on-surface-variant":"#e2bfb0","on-background":"#e3e2e7","secondary":"#59dea0","primary-fixed-dim":"#ffb693","on-primary-fixed-variant":"#7a3000","inverse-surface":"#e3e2e7","on-tertiary-fixed":"#410005","primary":"#ffb693","on-tertiary-fixed-variant":"#900b19","on-secondary-fixed":"#002112","outline-variant":"#5a4136","outline":"#a98a7d","tertiary-fixed":"#ffdad7","surface":"#121317","surface-dim":"#121317","inverse-on-surface":"#2f3035","on-surface":"#e3e2e7","surface-container-low":"#1a1b1f","on-primary-container":"#572000","inverse-primary":"#a04100"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{gutter:"0.5rem","space-md":"0.75rem","space-lg":"1rem","space-sm":"0.5rem","space-xs":"0.25rem","space-xl":"1.25rem",margin:"0.75rem"},fontFamily:{"headline-md":["Inter"],"headline-lg":["Inter"],"label-sm":["Inter"],"body-sm":["Inter"],"data-mono-sm":["Inter"],"body-md":["Inter"],"title-sm":["Inter"],"data-mono-md":["Inter"],"data-mono-lg":["Inter"],"headline-sm":["Inter"],"title-md":["Inter"],"label-md":["Inter"]},fontSize:{"headline-md":["22px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-lg":["28px",{lineHeight:"34px",letterSpacing:"-0.02em",fontWeight:"700"}],"label-sm":["10px",{lineHeight:"12px",letterSpacing:"0.03em",fontWeight:"500"}],"body-sm":["12px",{lineHeight:"16px",letterSpacing:"0em",fontWeight:"400"}],"data-mono-sm":["11px",{lineHeight:"14px",letterSpacing:"0em",fontWeight:"500"}],"body-md":["14px",{lineHeight:"20px",letterSpacing:"0em",fontWeight:"400"}],"title-sm":["13px",{lineHeight:"18px",letterSpacing:"0em",fontWeight:"600"}],"data-mono-md":["13px",{lineHeight:"16px",letterSpacing:"0em",fontWeight:"500"}],"data-mono-lg":["18px",{lineHeight:"22px",letterSpacing:"-0.01em",fontWeight:"600"}],"headline-sm":["18px",{lineHeight:"24px",letterSpacing:"0em",fontWeight:"600"}],"title-md":["15px",{lineHeight:"20px",letterSpacing:"-0.01em",fontWeight:"600"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"600"}]}}}};</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.25)]"><div class="h-14 px-margin flex items-center justify-between relative"><button aria-label="Go Back" class="w-11 h-11 flex items-center justify-center text-on-surface hover:text-primary transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[20px]">arrow_back</span></button><div class="absolute left-1/2 -translate-x-1/2 flex items-center justify-center pointer-events-none"><h1 class="font-title-md text-title-md text-on-surface uppercase tracking-wider text-center">Risk Management</h1></div><div class="flex items-center gap-space-xs"><button aria-label="Information" class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">info</span></button><button aria-label="Settings" class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">settings</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-14 pb-safe bg-surface flex-1"><div class="flex flex-col w-full">
+<!-- Interactive Export Toast notification -->
+<div class="fixed top-16 left-1/2 -translate-x-1/2 z-50 transform -translate-y-6 opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-space-sm px-space-md py-space-xs rounded-xl bg-surface-bright text-on-surface shadow-xl border border-surface-variant" id="export-toast">
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+<span class="font-label-md text-label-md">Audit export initiated (CSV)</span>
+</div>
+<!-- Header Supplemental Action Row (under App Shell) -->
+<div class="px-margin pt-space-xs pb-space-sm flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-data-mono-sm text-data-mono-sm uppercase text-secondary">Real-Time Sentinel Active</span>
+</div>
+<button aria-label="Export Guardian Logs" class="flex items-center gap-space-xs px-space-sm py-1 rounded-lg bg-surface-container hover:bg-surface-variant transition-colors text-on-surface-variant" onclick="triggerExport()">
+<span class="material-symbols-outlined text-[16px] text-primary">download</span>
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-on-surface">Export CSV</span>
+</button>
+</div>
+<!-- Subheader Narrative Description -->
+<div class="px-margin mb-space-md">
+<p class="font-body-sm text-body-sm text-on-surface-variant/80 leading-relaxed">
+      Complete chronological history of portfolio risk triggers, automations, and approvals.
+    </p>
+</div>
+<!-- Horizontal Filter Chips Row -->
+<div class="px-margin mb-space-lg flex items-center gap-space-xs overflow-x-auto no-scrollbar py-0.5">
+<!-- Filter: All -->
+<button class="filter-btn active flex items-center gap-1.5 px-space-md py-1.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md transition-all whitespace-nowrap shadow-sm" onclick="filterLogs('all', this)">
+<span class="material-symbols-outlined text-[14px]">tune</span>
+<span>All (4)</span>
+</button>
+<!-- Filter: Executed -->
+<button class="filter-btn flex items-center gap-1.5 px-space-md py-1.5 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all whitespace-nowrap" onclick="filterLogs('executed', this)">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span>Executed</span>
+</button>
+<!-- Filter: Pending -->
+<button class="filter-btn flex items-center gap-1.5 px-space-md py-1.5 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all whitespace-nowrap" onclick="filterLogs('pending', this)">
+<span class="w-1.5 h-1.5 rounded-full bg-[#FFD234]"></span>
+<span>Pending</span>
+</button>
+<!-- Filter: Dismissed -->
+<button class="filter-btn flex items-center gap-1.5 px-space-md py-1.5 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all whitespace-nowrap" onclick="filterLogs('dismissed', this)">
+<span class="w-1.5 h-1.5 rounded-full bg-surface-variant"></span>
+<span>Dismissed</span>
+</button>
+</div>
+<!-- System Health Mini Matrix Card -->
+<div class="px-margin mb-space-md">
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">shield</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant/70 block">Autonomous Guard</span>
+<span class="font-title-sm text-title-sm text-on-surface">3 Invariants Monitored</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs text-secondary bg-secondary/10 px-space-sm py-1 rounded-lg">
+<span class="font-data-mono-sm text-data-mono-sm font-semibold">0 FAILURES</span>
+</div>
+</div>
+</div>
+<!-- Chronological Timeline Cards Stack -->
+<div class="px-margin flex flex-col gap-space-sm mb-space-xl" id="timeline-container">
+<!-- Card 1: Executed Strategy A & B Exposure -->
+<div class="log-card relative p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors overflow-hidden flex flex-col gap-space-xs" data-status="executed">
+<!-- Status Bar Accent Left -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-secondary rounded-l-xl"></div>
+<!-- Header Row: Timestamp & Status Chip -->
+<div class="flex items-center justify-between pl-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">schedule</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">Today, 14:32:05 UTC</span>
+</div>
+<span class="px-2 py-0.5 rounded-lg bg-secondary/15 text-secondary font-label-sm text-label-sm uppercase tracking-wider font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+          Executed
+        </span>
+</div>
+<!-- Target Asset / Strategy Scope -->
+<div class="pl-1 flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">TARGET:</span>
+<span class="font-label-sm text-label-sm bg-surface-container-highest px-2 py-0.5 rounded-lg text-on-surface">Strategy A &amp; Strategy B</span>
+</div>
+<!-- Action Headline -->
+<div class="pl-1 pt-0.5">
+<h2 class="font-title-md text-title-md text-on-surface font-semibold tracking-tight">Reduced Strategy A &amp; B exposure by 50%</h2>
+</div>
+<!-- Reason / Context -->
+<div class="pl-1">
+<p class="font-body-sm text-body-sm text-on-surface-variant/90 leading-snug">
+          User approved via mobile prompt following BTC 1h implied volatility surge (<span class="font-data-mono-sm text-error font-medium">+36%</span>).
+        </p>
+</div>
+<!-- Metric Impact Summary Banner -->
+<div class="mt-space-xs pl-1">
+<div class="p-space-sm rounded-lg bg-surface-container-lowest flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-secondary">trending_down</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Stressed loss:</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant/60 line-through">₹14,200</span>
+<span class="material-symbols-outlined text-[12px] text-on-surface-variant">arrow_forward</span>
+<span class="font-data-mono-sm text-data-mono-sm font-semibold text-secondary">₹6,800</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2: Executed Strategy B Pause -->
+<div class="log-card relative p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors overflow-hidden flex flex-col gap-space-xs" data-status="executed">
+<!-- Status Bar Accent Left -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-secondary rounded-l-xl"></div>
+<!-- Header Row: Timestamp & Status Chip -->
+<div class="flex items-center justify-between pl-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">schedule</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">Yesterday, 09:15:22 UTC</span>
+</div>
+<span class="px-2 py-0.5 rounded-lg bg-secondary/15 text-secondary font-label-sm text-label-sm uppercase tracking-wider font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+          Executed
+        </span>
+</div>
+<!-- Target Asset / Strategy Scope -->
+<div class="pl-1 flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">TARGET:</span>
+<span class="font-label-sm text-label-sm bg-surface-container-highest px-2 py-0.5 rounded-lg text-on-surface">Strategy B (Trading Bot)</span>
+</div>
+<!-- Action Headline -->
+<div class="pl-1 pt-0.5">
+<h2 class="font-title-md text-title-md text-on-surface font-semibold tracking-tight">Paused new entries - Pre-authorised</h2>
+</div>
+<!-- Reason / Context -->
+<div class="pl-1">
+<p class="font-body-sm text-body-sm text-on-surface-variant/90 leading-snug">
+          Correlation overlap index reached <span class="font-data-mono-sm text-[#FFD234] font-medium">0.81</span> against Strategy A.
+        </p>
+</div>
+<!-- Context Footnote Tag -->
+<div class="pl-1 mt-0.5 flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 text-[11px] font-medium text-on-surface-variant/70 bg-surface-container-low px-2 py-0.5 rounded-lg">
+<span class="material-symbols-outlined text-[13px] text-primary">smart_toy</span>
+          Automated rule #CORR-80
+        </span>
+</div>
+</div>
+<!-- Card 3: Pending Portfolio Rebalance -->
+<div class="log-card relative p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors overflow-hidden flex flex-col gap-space-xs" data-status="pending">
+<!-- Status Bar Accent Left -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-[#FFD234] rounded-l-xl"></div>
+<!-- Header Row: Timestamp & Status Chip -->
+<div class="flex items-center justify-between pl-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">schedule</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">28 Nov 2026, 18:40:11 UTC</span>
+</div>
+<span class="px-2 py-0.5 rounded-lg bg-[#FFD234]/15 text-[#FFD234] font-label-sm text-label-sm uppercase tracking-wider font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#FFD234] animate-pulse"></span>
+          Awaiting Approval
+        </span>
+</div>
+<!-- Target Asset / Strategy Scope -->
+<div class="pl-1 flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">TARGET:</span>
+<span class="font-label-sm text-label-sm bg-surface-container-highest px-2 py-0.5 rounded-lg text-on-surface">Portfolio Level</span>
+</div>
+<!-- Action Headline -->
+<div class="pl-1 pt-0.5">
+<h2 class="font-title-md text-title-md text-on-surface font-semibold tracking-tight">Rebalanced Risk Budget</h2>
+</div>
+<!-- Reason / Context -->
+<div class="pl-1">
+<p class="font-body-sm text-body-sm text-on-surface-variant/90 leading-snug">
+          Scheduled weekly delta-neutral review.
+        </p>
+</div>
+<!-- Action Row for Pending State -->
+<div class="mt-space-xs pl-1 flex items-center gap-space-sm pt-1">
+<button class="flex-1 py-1.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-semibold text-center hover:opacity-90 active:scale-[0.98] transition-all">
+          Review &amp; Approve
+        </button>
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-high text-on-surface-variant font-label-md text-label-md hover:text-on-surface transition-colors">
+          Ignore
+        </button>
+</div>
+</div>
+<!-- Card 4: Dismissed Delta Hedge Recommendation -->
+<div class="log-card relative p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors overflow-hidden flex flex-col gap-space-xs opacity-80" data-status="dismissed">
+<!-- Status Bar Accent Left -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-surface-variant rounded-l-xl"></div>
+<!-- Header Row: Timestamp & Status Chip -->
+<div class="flex items-center justify-between pl-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant/70">schedule</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant/70">25 Nov 2026, 11:20:00 UTC</span>
+</div>
+<span class="px-2 py-0.5 rounded-lg bg-surface-variant/50 text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-on-surface-variant/60"></span>
+          Dismissed
+        </span>
+</div>
+<!-- Target Asset / Strategy Scope -->
+<div class="pl-1 flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-bold tracking-wider">TARGET:</span>
+<span class="font-label-sm text-label-sm bg-surface-container-highest px-2 py-0.5 rounded-lg text-on-surface-variant">Strategy A (Marketplace)</span>
+</div>
+<!-- Action Headline -->
+<div class="pl-1 pt-0.5">
+<h2 class="font-title-md text-title-md text-on-surface-variant font-medium tracking-tight">Delta Hedge Recommendation</h2>
+</div>
+<!-- Reason / Context -->
+<div class="pl-1">
+<p class="font-body-sm text-body-sm text-on-surface-variant/70 leading-snug">
+          Dismissed by user Aman.
+        </p>
+</div>
+</div>
+</div>
+<!-- Empty State Placeholder (Hidden by default) -->
+<div class="hidden px-margin py-space-xl text-center flex-col items-center justify-center gap-space-sm" id="empty-state">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[24px]">filter_list_off</span>
+</div>
+<span class="font-title-sm text-title-sm text-on-surface">No events found</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant/70">There are no risk logs matching the selected filter criteria.</p>
+</div>
+<!-- Institutional Audit Compliance Footer Card -->
+<div class="px-margin pb-space-xl">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-1.5">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary">verified_user</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Institutional Compliance Stamp</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant/70 leading-normal">
+        All figures are illustrative demo values, not Delta performance data. Conversion Rate: 1 USD = ₹85
+      </p>
+</div>
+</div>
+</div>
+<script>
+  function filterLogs(status, btnElement) {
+    // Update button states
+    const buttons = document.querySelectorAll('.filter-btn');
+    buttons.forEach(btn => {
+      btn.classList.remove('bg-primary-container', 'text-on-primary');
+      btn.classList.add('bg-surface-container', 'text-on-surface-variant');
+    });
+
+    btnElement.classList.remove('bg-surface-container', 'text-on-surface-variant');
+    btnElement.classList.add('bg-primary-container', 'text-on-primary');
+
+    // Filter cards
+    const cards = document.querySelectorAll('.log-card');
+    let visibleCount = 0;
+
+    cards.forEach(card => {
+      if (status === 'all' || card.dataset.status === status) {
+        card.style.display = 'flex';
+        visibleCount++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+
+    // Toggle empty state
+    const emptyState = document.getElementById('empty-state');
+    if (visibleCount === 0) {
+      emptyState.classList.remove('hidden');
+      emptyState.classList.add('flex');
+    } else {
+      emptyState.classList.remove('flex');
+      emptyState.classList.add('hidden');
+    }
+  }
+
+  function triggerExport() {
+    const toast = document.getElementById('export-toast');
+    toast.classList.remove('opacity-0', 'pointer-events-none', '-translate-y-6');
+    toast.classList.add('opacity-100', 'translate-y-0');
+
+    setTimeout(() => {
+      toast.classList.remove('opacity-100', 'translate-y-0');
+      toast.classList.add('opacity-0', 'pointer-events-none', '-translate-y-6');
+    }, 2400);
+  }
+</script></main></body></html>

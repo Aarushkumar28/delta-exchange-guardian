@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-variant":"#343439","surface-bright":"#38393d","secondary-fixed-dim":"#59dea0","surface-container-highest":"#343439","on-secondary-fixed-variant":"#005234","tertiary-fixed-dim":"#ffb3ae","surface-container-high":"#292a2e","secondary-fixed":"#78fbbb","on-error-container":"#ffdad6","on-secondary-container":"#00341f","tertiary":"#ffb3ae","tertiary-container":"#ff6764","surface-tint":"#ffb693","error-container":"#93000a","on-tertiary":"#68000c","primary-container":"#ff6b00","on-secondary":"#003823","primary-fixed":"#ffdbcc","on-error":"#690005","on-primary":"#561f00","error":"#ffb4ab","secondary-container":"#01a870","background":"#121317","surface-container":"#1e1f24","on-primary-fixed":"#351000","on-tertiary-container":"#6a000c","surface-container-lowest":"#0d0e12","on-surface-variant":"#e2bfb0","on-background":"#e3e2e7","secondary":"#59dea0","primary-fixed-dim":"#ffb693","on-primary-fixed-variant":"#7a3000","inverse-surface":"#e3e2e7","on-tertiary-fixed":"#410005","primary":"#ffb693","on-tertiary-fixed-variant":"#900b19","on-secondary-fixed":"#002112","outline-variant":"#5a4136","outline":"#a98a7d","tertiary-fixed":"#ffdad7","surface":"#121317","surface-dim":"#121317","inverse-on-surface":"#2f3035","on-surface":"#e3e2e7","surface-container-low":"#1a1b1f","on-primary-container":"#572000","inverse-primary":"#a04100"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{gutter:"0.5rem","space-md":"0.75rem","space-lg":"1rem","space-sm":"0.5rem","space-xs":"0.25rem","space-xl":"1.25rem",margin:"0.75rem"},fontFamily:{"headline-md":["Inter"],"headline-lg":["Inter"],"label-sm":["Inter"],"body-sm":["Inter"],"data-mono-sm":["Inter"],"body-md":["Inter"],"title-sm":["Inter"],"data-mono-md":["Inter"],"data-mono-lg":["Inter"],"headline-sm":["Inter"],"title-md":["Inter"],"label-md":["Inter"]},fontSize:{"headline-md":["22px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-lg":["28px",{lineHeight:"34px",letterSpacing:"-0.02em",fontWeight:"700"}],"label-sm":["10px",{lineHeight:"12px",letterSpacing:"0.03em",fontWeight:"500"}],"body-sm":["12px",{lineHeight:"16px",letterSpacing:"0em",fontWeight:"400"}],"data-mono-sm":["11px",{lineHeight:"14px",letterSpacing:"0em",fontWeight:"500"}],"body-md":["14px",{lineHeight:"20px",letterSpacing:"0em",fontWeight:"400"}],"title-sm":["13px",{lineHeight:"18px",letterSpacing:"0em",fontWeight:"600"}],"data-mono-md":["13px",{lineHeight:"16px",letterSpacing:"0em",fontWeight:"500"}],"data-mono-lg":["18px",{lineHeight:"22px",letterSpacing:"-0.01em",fontWeight:"600"}],"headline-sm":["18px",{lineHeight:"24px",letterSpacing:"0em",fontWeight:"600"}],"title-md":["15px",{lineHeight:"20px",letterSpacing:"-0.01em",fontWeight:"600"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"600"}]}}}};</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.25)]"><div class="h-14 px-margin flex items-center justify-between relative"><button aria-label="Go Back" class="w-11 h-11 flex items-center justify-center text-on-surface hover:text-primary transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[20px]">arrow_back</span></button><div class="absolute left-1/2 -translate-x-1/2 flex items-center justify-center pointer-events-none"><h1 class="font-title-md text-title-md text-on-surface uppercase tracking-wider text-center">Risk Management</h1></div><div class="flex items-center gap-space-xs"><button aria-label="Information" class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">info</span></button><button aria-label="Settings" class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">settings</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-14 pb-safe bg-surface flex-1"><div class="flex flex-col w-full text-on-surface pb-8">
+<!-- Segmented Workflow Navigation Tabs -->
+<div class="flex items-center justify-between px-margin pt-2 bg-surface-container-lowest">
+<div class="flex items-center w-full justify-between">
+<button class="flex flex-col items-center py-2 px-1 text-on-surface-variant hover:text-on-surface transition-colors">
+<span class="font-label-md text-label-md">Overview</span>
+<span class="w-full h-0.5 mt-1.5 bg-transparent"></span>
+</button>
+<button class="flex flex-col items-center py-2 px-1 text-on-surface-variant hover:text-on-surface transition-colors">
+<span class="font-label-md text-label-md">Detect</span>
+<span class="w-full h-0.5 mt-1.5 bg-transparent"></span>
+</button>
+<button class="flex flex-col items-center py-2 px-1 text-primary-container font-semibold">
+<span class="font-label-md text-label-md text-primary-container">Preview</span>
+<span class="w-full h-0.5 mt-1.5 bg-primary-container rounded-full"></span>
+</button>
+<button class="flex flex-col items-center py-2 px-1 text-on-surface-variant hover:text-on-surface transition-colors">
+<span class="font-label-md text-label-md">Intervene</span>
+<span class="w-full h-0.5 mt-1.5 bg-transparent"></span>
+</button>
+</div>
+</div>
+<!-- Header Section & Tool Mission -->
+<div class="px-margin pt-4 pb-3">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Preview Before You Subscribe</span>
+<span class="material-symbols-outlined text-primary-container text-[20px]" style="font-variation-settings: 'FILL' 1;">insights</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-relaxed">
+      What does adding a new strategy do to my portfolio tail risk?
+    </p>
+</div>
+<!-- Selector Section -->
+<div class="px-margin flex flex-col gap-space-sm mb-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">
+        Select Candidate Strategy to Test
+      </span>
+<span class="font-data-mono-sm text-data-mono-sm text-primary-container flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]">bolt</span> Live Stress Grid
+      </span>
+</div>
+<!-- Candidate Pair Side-by-Side Cards -->
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Strategy C: Overlapping & High Risk -->
+<div class="cursor-pointer relative flex flex-col justify-between p-space-sm rounded-xl bg-surface-container transition-all shadow-sm" id="card-strat-c" onclick="selectStrategy('C')">
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface">Strategy C</span>
+<span class="px-1.5 py-0.5 rounded bg-tertiary-container/20 text-tertiary font-label-sm text-label-sm font-semibold">
+              Warning
+            </span>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-tertiary font-medium">BTC Options Seller</span>
+<p class="font-body-sm text-[11px] text-on-surface-variant leading-tight mt-0.5">
+            Another premium seller
+          </p>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-low/70 -mx-space-sm -mb-space-sm p-space-xs px-2 rounded-b-xl flex items-center justify-between">
+<span class="font-data-mono-sm text-[10px] text-tertiary font-semibold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">warning</span> High Overlap (+82%)
+          </span>
+<div class="w-4 h-4 rounded-full bg-surface-variant flex items-center justify-center opacity-40" id="check-strat-c">
+<span class="material-symbols-outlined text-[12px] text-on-surface">check</span>
+</div>
+</div>
+</div>
+<!-- Strategy D: Selected Non-correlated Strategy -->
+<div class="cursor-pointer relative flex flex-col justify-between p-space-sm rounded-xl bg-surface-container-high transition-all shadow-md" id="card-strat-d" onclick="selectStrategy('D')">
+<!-- Visual Accent Indicator -->
+<div class="absolute -top-1.5 right-2 px-1.5 py-0.2 bg-primary-container text-on-primary font-label-sm text-[9px] uppercase tracking-wider rounded font-bold shadow-sm">
+          Selected
+        </div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-on-surface font-bold">Strategy D</span>
+<span class="px-1.5 py-0.5 rounded bg-secondary-container/20 text-secondary-fixed-dim font-label-sm text-label-sm font-semibold">
+              Optimal
+            </span>
+</div>
+<span class="font-data-mono-sm text-data-mono-sm text-secondary-fixed-dim font-medium">Trend BTC Futures</span>
+<p class="font-body-sm text-[11px] text-on-surface-variant leading-tight mt-0.5">
+            Directional momentum &amp; hedging
+          </p>
+</div>
+<div class="mt-3 pt-2 bg-surface-container-highest/60 -mx-space-sm -mb-space-sm p-space-xs px-2 rounded-b-xl flex items-center justify-between">
+<span class="font-data-mono-sm text-[10px] text-secondary font-semibold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">verified</span> Divergent Alpha
+          </span>
+<div class="w-4 h-4 rounded-full bg-primary-container flex items-center justify-center text-on-primary" id="check-strat-d">
+<span class="material-symbols-outlined text-[12px] font-bold">check</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Re-simulate Execution Bar -->
+<button class="w-full h-10 mt-1 rounded-lg bg-surface-container-high hover:bg-surface-variant text-on-surface flex items-center justify-center gap-space-xs font-title-sm text-title-sm active:scale-[0.99] transition-all" onclick="triggerSimulate()">
+<span class="material-symbols-outlined text-primary text-[18px] transition-transform duration-500" id="refresh-icon">sync</span>
+<span>Simulate Adding Strategy</span>
+</button>
+</div>
+<!-- Simulation Results Card -->
+<div class="px-margin mb-space-md">
+<div class="bg-surface-container p-space-md rounded-xl shadow-lg flex flex-col gap-space-md">
+<!-- Card Title & Dashed Risk Tooltip Trigger -->
+<div class="flex items-center justify-between pb-1">
+<div class="flex items-center gap-1.5 cursor-pointer">
+<span class="font-title-sm text-title-sm text-on-surface underline decoration-dashed decoration-on-surface-variant/60 underline-offset-4">
+            Estimated 95% Stressed Portfolio Loss
+          </span>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px]">info</span>
+</div>
+<span class="font-data-mono-sm text-[10px] text-on-surface-variant uppercase tracking-wider bg-surface-container-lowest px-1.5 py-0.5 rounded">
+          99.5% VaR (1h)
+        </span>
+</div>
+<!-- Comparative Loss Bars Visualization -->
+<div class="flex flex-col gap-space-md">
+<!-- Bar 1: Baseline Current Portfolio -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between text-body-sm">
+<span class="font-body-sm text-on-surface-variant">Current Portfolio (A + B)</span>
+<div class="flex items-baseline gap-1">
+<span class="font-data-mono-md text-data-mono-md text-on-surface font-semibold">₹9,400</span>
+<span class="font-data-mono-sm text-data-mono-sm text-on-surface-variant">($110.50)</span>
+</div>
+</div>
+<!-- Comparative Bar Track -->
+<div class="w-full h-3 bg-surface-container-lowest rounded overflow-hidden p-0.5 flex items-center">
+<div class="h-full bg-surface-variant rounded transition-all duration-700 ease-out" style="width: 40%;"></div>
+</div>
+<span class="font-label-sm text-[10px] text-on-surface-variant/80">Benchmark tail stress threshold</span>
+</div>
+<!-- Bar 2: Adding Strategy C (Risk Explosion) -->
+<div class="flex flex-col gap-1.5 p-2 rounded-lg bg-surface-container-low transition-all" id="row-strat-c">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="font-body-sm text-body-sm text-tertiary font-medium">With Strategy C (+₹15k)</span>
+<span class="px-1.5 py-0.5 rounded bg-tertiary-container/30 text-tertiary font-label-sm text-[10px] font-bold">
+                +38% Risk Spike
+              </span>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="font-data-mono-md text-data-mono-md text-tertiary font-bold">₹12,970</span>
+<span class="font-data-mono-sm text-data-mono-sm text-tertiary/80">($152.50)</span>
+</div>
+</div>
+<!-- Bar Track (Dangerous Loss) -->
+<div class="w-full h-3 bg-surface-container-lowest rounded overflow-hidden p-0.5 flex items-center">
+<div class="h-full bg-tertiary-container rounded transition-all duration-700 ease-out relative" style="width: 80%;">
+<div class="absolute inset-0 bg-white/10 animate-pulse"></div>
+</div>
+</div>
+<div class="flex justify-between items-center text-[10px]">
+<span class="text-tertiary font-data-mono-sm">Concentrated short volatility drag</span>
+<span class="text-tertiary font-semibold">Elevated Ruin Tail</span>
+</div>
+</div>
+<!-- Bar 3: Adding Strategy D (Resilient & Efficient) -->
+<div class="flex flex-col gap-1.5 p-2 rounded-lg bg-surface-container-high transition-all" id="row-strat-d">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="font-body-sm text-body-sm text-secondary font-medium">With Strategy D (+₹15k)</span>
+<span class="px-1.5 py-0.5 rounded bg-secondary-container/25 text-secondary font-label-sm text-[10px] font-bold">
+                +6% Moderate Risk
+              </span>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="font-data-mono-md text-data-mono-md text-secondary font-bold">₹9,960</span>
+<span class="font-data-mono-sm text-data-mono-sm text-secondary-fixed-dim">($117.10)</span>
+</div>
+</div>
+<!-- Bar Track (Optimal Diversification) -->
+<div class="w-full h-3 bg-surface-container-lowest rounded overflow-hidden p-0.5 flex items-center">
+<div class="h-full bg-secondary-container rounded transition-all duration-700 ease-out" style="width: 43%;"></div>
+</div>
+<div class="flex justify-between items-center text-[10px]">
+<span class="text-secondary font-data-mono-sm">Delta hedge buffers down-leg shock</span>
+<span class="text-secondary font-semibold">Safe Allocation</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Verdict Banner -->
+<div class="px-margin mb-space-lg">
+<div class="bg-surface-container-high rounded-xl p-space-md shadow-md flex flex-col gap-space-sm relative overflow-hidden">
+<!-- Subtle Decorative Accent Glow -->
+<div class="absolute -right-12 -top-12 w-32 h-32 rounded-full bg-secondary/10 blur-2xl pointer-events-none"></div>
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-secondary-container/30 flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">shield</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-secondary font-bold">Recommended: Strategy D</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tail-Risk Optimization Engine</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+        Strategy D adds far less risk than C. Its momentum profile provides natural diversification against your options-selling strategies during market turbulence.
+      </p>
+<!-- Key Quantitative Comparison Pill Tags -->
+<div class="flex items-center gap-2 pt-1">
+<div class="flex items-center gap-1 bg-surface-container px-2 py-1 rounded">
+<span class="material-symbols-outlined text-secondary text-[14px]">trending_up</span>
+<span class="font-data-mono-sm text-[11px] text-on-surface">Diversification: <b class="text-secondary">92/100</b></span>
+</div>
+<div class="flex items-center gap-1 bg-surface-container px-2 py-1 rounded">
+<span class="material-symbols-outlined text-primary-container text-[14px]">lock_clock</span>
+<span class="font-data-mono-sm text-[11px] text-on-surface">Drawdown Buffer: <b class="text-primary-container">High</b></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Action CTA Panel -->
+<div class="px-margin flex flex-col gap-space-sm mb-4">
+<!-- Primary Execution CTA -->
+<button class="w-full h-11 rounded-lg bg-primary-container hover:bg-on-primary-fixed-variant active:scale-[0.98] transition-all flex items-center justify-center text-on-primary font-title-md text-title-md font-bold shadow-md shadow-primary-container/20">
+<span>Subscribe to Strategy D</span>
+<span class="material-symbols-outlined ml-1.5 text-[18px]">arrow_forward</span>
+</button>
+<!-- Secondary Action -->
+<button class="w-full h-10 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center font-title-sm text-title-sm transition-colors" onclick="history.back()">
+<span>Skip &amp; Return</span>
+</button>
+</div>
+<!-- Legal Footnote -->
+<div class="px-margin flex items-center justify-between text-on-surface-variant/70 font-data-mono-sm text-[10px] pb-2">
+<span>Illustrative estimate, not a guarantee.</span>
+<span>Conversion: 1 USD = ₹85.00</span>
+</div>
+</div>
+<script>
+  function selectStrategy(type) {
+    const cardC = document.getElementById('card-strat-c');
+    const cardD = document.getElementById('card-strat-d');
+    const checkC = document.getElementById('check-strat-c');
+    const checkD = document.getElementById('check-strat-d');
+
+    if (type === 'C') {
+      cardC.classList.add('bg-surface-container-high');
+      cardC.classList.remove('bg-surface-container');
+      cardD.classList.remove('bg-surface-container-high');
+      cardD.classList.add('bg-surface-container');
+
+      checkC.classList.remove('opacity-40', 'bg-surface-variant');
+      checkC.classList.add('bg-tertiary-container', 'text-on-tertiary');
+      checkD.classList.add('opacity-40', 'bg-surface-variant');
+      checkD.classList.remove('bg-primary-container', 'text-on-primary');
+    } else {
+      cardD.classList.add('bg-surface-container-high');
+      cardD.classList.remove('bg-surface-container');
+      cardC.classList.remove('bg-surface-container-high');
+      cardC.classList.add('bg-surface-container');
+
+      checkD.classList.remove('opacity-40', 'bg-surface-variant');
+      checkD.classList.add('bg-primary-container', 'text-on-primary');
+      checkC.classList.add('opacity-40', 'bg-surface-variant');
+      checkC.classList.remove('bg-tertiary-container', 'text-on-tertiary');
+    }
+  }
+
+  function triggerSimulate() {
+    const icon = document.getElementById('refresh-icon');
+    if (icon) {
+      icon.classList.add('rotate-180');
+      setTimeout(() => {
+        icon.classList.remove('rotate-180');
+      }, 500);
+    }
+  }
+</script></main></body></html>

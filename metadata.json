@@ -1,0 +1,8 @@
+{
+  "name": "Algo Hub — Guardian",
+  "description": "Portfolio risk intelligence, collision detection, tail-risk preview, and adaptive intervention console for algorithmic derivatives strategies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
